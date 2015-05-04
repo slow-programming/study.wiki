@@ -1,4 +1,3 @@
-# Chronicles
 
 ## RDD, Spark
 
