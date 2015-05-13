@@ -1,3 +1,17 @@
+## 2015-05-18(월) 
+
+## 2015-05-12(화) Splunk
+
+General Data
+
+- splunk 홈 : http://ko.splunk.com/
+- slideshare의 자료들 : http://www.slideshare.net/search/slideshow?searchfrom=header&q=splunk
+- youtube의 자료들 : https://www.youtube.com/results?search_query=splunk
+
+토의내용
+
+- 설정없이 알아서 인식하고 분석하고 제안해주는 점이 오픈소스와 확연히 구분되는 부분이다
+- Mesos + Marathon + Chronos + Docker 를 사용하여 전체 환경 구성과 운영을 어떤식으로 해볼지 고민 가치가 있다(이슈 등록)
 
 ## 2015-04-27(월) RDD, Spark
 
@@ -16,14 +30,3 @@
 - 제안하는 주제를 리스트에 올리고, 이를 투표해서 다음 주제를 정하자.
 - 지식 전달이 아닌, 생각들을 공유하고 토의하자. 그럴려면 공부하고 와야 한다.
 - 2주에 한번 씩 진행. 술자리에서 더 취하기 전 30분에 집중적으로.
-
-
-## Splunk
-
-General Data
-
-- splunk 홈 : http://ko.splunk.com/
-- slideshare의 자료들 : http://www.slideshare.net/search/slideshow?searchfrom=header&q=splunk
-- youtube의 자료들 : https://www.youtube.com/results?search_query=splunk
-
-
