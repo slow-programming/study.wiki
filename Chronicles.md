@@ -1,8 +1,56 @@
-## 2015-05-18(월) 프로그래머의 객관적 역량측정
+## 2015-05-26(화) FlatBufferes
 
 General Data
 
-- [#1](../issues/1)
+- home : https://google.github.io/flatbuffers/index.html
+- source home : https://github.com/google/flatbuffers
+
+개요
+- 시리얼라이징 방법 중 하나. 기존 방법 : protocolbuffers, avrio, thrift, json, xml
+- schema 파일을 작성하고, 컴파일하여 java 등 언어의 소스코드를 자동생성.
+- c#, c++, java, go, python 지원
+- deserializing할 때 parsing이나 unpacking을 하지 않는다고 한다.
+- 자체 데이타 메모리외에 별개의 메모리를 사용하지 않는다 한다.
+- 모바일 게임을 타게팅했다고 한다.
+
+소스내 주요 파일
+- 스키마 파일 : [monster_test.fbs](https://github.com/google/flatbuffers/blob/master/tests/monster_test.fbs)
+- 생성된 파일 : [Monster.java] (https://github.com/google/flatbuffers/blob/master/tests/MyGame/Example/Monster.java)
+- 테스트 코드 : [JavaTest.java] (https://github.com/google/flatbuffers/blob/master/tests/JavaTest.java)
+
+사용예
+
+copy from https://github.com/google/flatbuffers/blob/master/tests/JavaTest.java
+
+    // when read from binary data
+    ByteBuffer bb = ByteBuffer.wrap(serializedBinaryData);
+    Monster monster = Monster.getRootAsMonster(bb);
+    short hp = monster.hp();
+    Vec3 pos = monster.pos();
+    
+    // when write into binary data
+    FlatBufferBuilder fbb = new FlatBufferBuilder();
+   
+    Monster.startMonster(fbb);
+    Monster.addPos(fbb, Vec3.createVec3(fbb, 1.0f, 2.0f, 3.0f, 3.0,
+                                                 Color.Green, (short)5, (byte)6));
+    Monster.addHp(fbb, (short)80);
+    Monster.addName(fbb, str);
+    Monster.addInventory(fbb, inv);
+    Monster.addTestType(fbb, (byte)Any.Monster);
+    Monster.addTest(fbb, mon2);
+    Monster.addTest4(fbb, test4);
+    Monster.addTestarrayofstring(fbb, testArrayOfString);
+    Monster.addTestbool(fbb, false);
+    int mon = Monster.endMonster(fbb);
+
+    Monster.finishMonsterBuffer(fbb, mon);
+
+임도형 개인 의견
+
+- write의 경우 사용이 살짝 번잡스럽다. 하지만 성능, 메모리 사용을 생각한다면 이정도는.
+
+
 
 ## 2015-05-12(화) Splunk
 
