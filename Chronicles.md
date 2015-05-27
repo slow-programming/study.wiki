@@ -51,6 +51,10 @@ copy from https://github.com/google/flatbuffers/blob/master/tests/JavaTest.java
 - write의 경우 사용이 살짝 번잡스럽다. 하지만 성능, 메모리 사용을 생각한다면 이정도는.
 
 
+토의
+
+다음 주제는 bitcoin
+
 
 ## 2015-05-12(화) Splunk
 
