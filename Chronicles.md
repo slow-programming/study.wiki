@@ -46,9 +46,15 @@ copy from https://github.com/google/flatbuffers/blob/master/tests/JavaTest.java
     Monster.finishMonsterBuffer(fbb, mon);
 
 임도형 개인 의견
-
+다
 - write의 경우 사용이 살짝 번잡스럽다. 하지만 성능, 메모리 사용을 생각한다면 이정도는.
 
+## Benchmark
+
+같은 방식으로 구현된 Cap'n Proto가 있다
+- home: https://capnproto.org
+- source: https://github.com/sandstorm-io/capnproto
+- 비교자료: https://capnproto.org/news/2014-06-17-capnproto-flatbuffers-sbe.html
 
 ## 토의
 
