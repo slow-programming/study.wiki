@@ -1,3 +1,15 @@
+# 2015-06-15(월) bitcoin
+
+## General Data
+- home: https://bitcoin.org/ko/
+
+## 개요
+- 중앙집중적이지 않은 가상화폐(블럭체인)
+- 네트웍으로 검증
+
+## 토의내용
+- 중앙집중적이지 않은 구조이지만 실제로 사용이 확대된다면 거대한 중앙집단이 생길것이다.
+
 # 2015-05-26(화) FlatBufferes
 
 ## General Data
