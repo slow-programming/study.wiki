@@ -1,3 +1,19 @@
+# 2015-06-29(월) Docker
+
+## 신규 참석자
+- 최진영
+
+## 자료
+- 홈 : https://www.docker.com/
+- 책 '가장 빨리 만나는 도커' : http://pyrasis.com/private/2014/11/30/publish-docker-for-the-really-impatient-book
+- 동영상 Docker 실제 사용 보기
+ - Docker로 RoR 배포하기 1/2 : https://www.youtube.com/watch?v=CC3E9UoCEZA
+ - Docker로 RoR 배포하기 2/2 : https://www.youtube.com/watch?v=t_YzzLoyVn8
+
+## 다음 주제
+- java8의 JVM
+
+
 # 2015-06-15(월) bitcoin
 
 ## General Data
