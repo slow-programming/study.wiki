@@ -1,3 +1,18 @@
+# 2015-08-24(월) notebook 타입 개발 환경
+
+## 개요
+- ipython에서 개발하는 환경
+- 웹의 UI를 사용
+- 실습하고, 결과를 html 파일로 저장.
+- 이를 http://nbviewer.ipython.org/ 같은 사이트에 올려 공유 한다.
+- 지인이 세미나 가서 실습한 예 : https://goo.gl/33ggNf (온라인으론 안보이네요. 다운로드해서 보세요)
+
+# 2015-08-10(월) Spotify
+
+# 2015-07-27(월) MSA(Micro Service Architecture)
+
+# 2015-07-13(월)
+
 # 2015-06-29(월) Docker
 
 ## 신규 참석자
