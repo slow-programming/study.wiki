@@ -1,4 +1,4 @@
-* [[Chronicles|Chronicles]]
+* [[진행 내역|진행 내역]]
 * [[Knowledge|Knowledge]]
 * [[제안하는 토픽|제안하는 토픽]]
 * [[진행 방식|진행 방식]]
